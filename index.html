@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yann Floyd Tchouteng | Engineering Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">YFT</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <p class="hero-greeting">Hello, I'm</p>
+            <h1 class="hero-name">Yann Floyd Tchouteng</h1>
+            <p class="hero-title">Engineering Student</p>
+            <p class="hero-tagline">Building intelligent systems at the intersection of hardware and software</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm an engineering student passionate about embedded systems, robotics, and
+                        hands-on problem solving. I enjoy designing projects that bridge the gap between
+                        hardware and software, from autonomous robots to sensor-driven systems.
+                    </p>
+                    <p>
+                        My work spans circuit design, microcontroller programming, signal processing,
+                        and full-stack development. I thrive on turning complex engineering challenges
+                        into working prototypes.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <span class="stat-number" data-target="5">0</span>
+                        <span class="stat-label">Projects Completed</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="8">0</span>
+                        <span class="stat-label">Technologies Used</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="3">0</span>
+                        <span class="stat-label">Languages Spoken</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="project-grid">
+
+                <article class="project-card featured">
+                    <div class="project-badge">Capstone</div>
+                    <div class="project-icon">&#129302;</div>
+                    <h3>Micromouse &mdash; Autonomous Maze Solver</h3>
+                    <p>
+                        Designed and built an autonomous maze-solving robot using an Arduino,
+                        VL53L0X time-of-flight distance sensors multiplexed through a PCA9548A I2C mux,
+                        and continuous-rotation FT90R servos. Implemented wall-following and
+                        flood-fill algorithms for real-time maze navigation.
+                    </p>
+                    <ul class="project-tags">
+                        <li>Arduino</li>
+                        <li>C/C++</li>
+                        <li>VL53L0X</li>
+                        <li>I2C</li>
+                        <li>Robotics</li>
+                    </ul>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-icon">&#9889;</div>
+                    <h3>Project Title</h3>
+                    <p>
+                        Describe this project here. What problem did it solve? What technologies
+                        did you use? What was the outcome?
+                    </p>
+                    <ul class="project-tags">
+                        <li>Tag 1</li>
+                        <li>Tag 2</li>
+                        <li>Tag 3</li>
+                    </ul>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-icon">&#128202;</div>
+                    <h3>Project Title</h3>
+                    <p>
+                        Describe this project here. What problem did it solve? What technologies
+                        did you use? What was the outcome?
+                    </p>
+                    <ul class="project-tags">
+                        <li>Tag 1</li>
+                        <li>Tag 2</li>
+                        <li>Tag 3</li>
+                    </ul>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-icon">&#128268;</div>
+                    <h3>Project Title</h3>
+                    <p>
+                        Describe this project here. What problem did it solve? What technologies
+                        did you use? What was the outcome?
+                    </p>
+                    <ul class="project-tags">
+                        <li>Tag 1</li>
+                        <li>Tag 2</li>
+                        <li>Tag 3</li>
+                    </ul>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="skills" id="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Tools</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Programming</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">C / C++</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Arduino</span>
+                        <span class="skill-tag">HTML / CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Hardware & EDA</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">KiCad</span>
+                        <span class="skill-tag">Proteus</span>
+                        <span class="skill-tag">LTspice</span>
+                        <span class="skill-tag">Soldering</span>
+                        <span class="skill-tag">PCB Design</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Embedded & Sensors</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">I2C / SPI</span>
+                        <span class="skill-tag">VL53L0X</span>
+                        <span class="skill-tag">Servo Control</span>
+                        <span class="skill-tag">Sensor Fusion</span>
+                        <span class="skill-tag">UART</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">Arduino IDE</span>
+                        <span class="skill-tag">Oscilloscope</span>
+                        <span class="skill-tag">Multimeter</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-text">
+                I'm currently open to internship opportunities, collaborations, and interesting
+                engineering challenges. Feel free to reach out!
+            </p>
+            <div class="contact-links">
+                <a href="mailto:your.email@example.com" class="contact-item">
+                    <span class="contact-icon">&#9993;</span>
+                    <span>your.email@example.com</span>
+                </a>
+                <a href="https://github.com/" class="contact-item" target="_blank" rel="noopener">
+                    <span class="contact-icon">&#128187;</span>
+                    <span>GitHub</span>
+                </a>
+                <a href="https://linkedin.com/in/" class="contact-item" target="_blank" rel="noopener">
+                    <span class="contact-icon">&#128100;</span>
+                    <span>LinkedIn</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 Yann Floyd Tchouteng. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
